@@ -1,0 +1,52 @@
+:root {
+  --bg: #07101c;
+  --hud-green: #5ef2a8;
+  --hud-cyan: #58d5ff;
+  --hud-amber: #ffba49;
+  --hud-red: #ff5468;
+  --panel-bg: rgba(7, 17, 30, 0.72);
+  --panel-border: rgba(88, 213, 255, 0.38);
+  --text-main: #eef7ff;
+  --text-dim: #9db7cf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text-main);
+  font-family: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+
+#ui-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
